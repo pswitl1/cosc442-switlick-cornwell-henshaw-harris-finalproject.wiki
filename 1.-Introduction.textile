@@ -9,6 +9,8 @@ The Introduction section of the Software Test Plan (STP) provides an overview of
 The Software Test Plan (STP) is designed to prescribe the scope, approach, resources, and schedule of all testing activities. The plan must identify the items to be tested, the features to be tested, the types of testing to be performed, the personnel responsible for testing, the resources and schedule required to complete testing, and the risks associated with the plan.
 
 1.1 Objectives 
+Our objective in this assessment is to test the net.sf.server.model package in the FreeCol project. This package has the highest average cyclomatic complexity at 5.02, the second most average lines of code per method at 22.6, and is a large package at 6,155 lines of code. These qualities make this package an important package to test. It most likely has lots of refactoring opportunities due to long methods with high cyclomatic complexity. When refactoring and testing it is likely to find bugs that we're not found before from prior testing. Using eclipse refactoring and testing plugins we will look at different classes in the package. We will also add a new feature after testing.
+
 (Describe, at a high level, the scope, approach, resources, and schedule of the testing activities. Provide a concise summary of the test plan objectives, the products to be delivered, major work activities, major work products, major milestones, required resources, and master high-level schedules, budget, and effort requirements.) 
 
 		1.2 Testing Strategy 
